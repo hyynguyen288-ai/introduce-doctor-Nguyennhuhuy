@@ -1,0 +1,27 @@
+h1{
+    background-color: #fde68a;
+    color:#78350F
+}
+body{
+    background-color: #fff7ed;
+}
+*{
+    font-family: cursive;
+}
+footer{
+    background-color: #78350f;
+    color:white;
+}
+.nav{
+    background-color: #FED7AA;
+    color:#78350F;
+}
+h2{
+    color:#78350F
+}
+    
+}
+.d1:hover{
+    color: yellow;
+    background-color:#78350F;
+}
